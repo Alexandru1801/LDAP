@@ -6,7 +6,6 @@ Vagrant.configure("2") do |config|
     dns.vm.network "private_network", ip: "192.168.57.5"
   end
 
-  # 2. Servidor Web / Negocio (192.168.57.7)
   config.vm.define "negocio" do |negocio|
     negocio.vm.hostname = "negocio.alexandru.test"
     negocio.vm.network "private_network", ip: "192.168.57.7"
